@@ -20,3 +20,4 @@ flowgen-output/
 venv/
 *.log
 .DS_Store
+/.isymcp-duet
